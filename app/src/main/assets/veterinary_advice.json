@@ -1,0 +1,510 @@
+{
+  "COCCIDIOSIS": {
+    "1-20": {
+      "HealthStatus": "Possible Coccidiosis Infection",
+      "RiskLevel": "Low",
+      "Symptoms": "May show mild diarrhea or reduced activity. Confirm with further observation.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Monitor birds closely for bloody or watery diarrhea.",
+          "Ensure clean water and feed to prevent worsening."
+        ],
+        "ShortTermManagement": "Check coop hygiene and reduce crowding. Observe for weight loss or lethargy.",
+        "PreventionStrategies": "Use medicated feed with coccidiostats as a precaution. Clean coop regularly.",
+        "RecoveryMonitoring": "Watch droppings and behavior for 5-7 days. Consult a veterinarian if symptoms appear."
+      },
+      "Disclaimer": "Low confidence detection. Consult a veterinarian for accurate diagnosis.",
+      "AlternativePredictions": [
+        {"label": "SALMONELLA", "confidence": 5},
+        {"label": "HEALTHY", "confidence": 10},
+        {"label": "NEWCASTLE DISEASE", "confidence": 2}
+      ]
+    },
+    "21-40": {
+      "HealthStatus": "Suspected Coccidiosis Infection",
+      "RiskLevel": "Moderate",
+      "Symptoms": "Possible bloody diarrhea, reduced egg production, or lethargy.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Start anticoccidial drugs like Amprolium at a low dose (consult label).",
+          "Separate potentially affected birds to monitor."
+        ],
+        "ShortTermManagement": "Improve coop cleanliness. Provide vitamins to support immunity.",
+        "PreventionStrategies": "Use coccidiostats in feed. Disinfect waterers and feeders.",
+        "RecoveryMonitoring": "Monitor droppings for 7-10 days. Seek veterinary advice if symptoms persist."
+      },
+      "Disclaimer": "Moderate confidence. Veterinary confirmation recommended.",
+      "AlternativePredictions": [
+        {"label": "SALMONELLA", "confidence": 6},
+        {"label": "HEALTHY", "confidence": 8},
+        {"label": "NEWCASTLE DISEASE", "confidence": 3}
+      ]
+    },
+    "41-60": {
+      "HealthStatus": "Likely Coccidiosis Infection",
+      "RiskLevel": "Moderate",
+      "Symptoms": "Bloody or watery diarrhea, weight loss, reduced egg production.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Administer anticoccidial drugs like Amprolium (follow dosage instructions).",
+          "Isolate affected birds to prevent spread."
+        ],
+        "ShortTermManagement": "Maintain clean, dry coop. Offer balanced diet with vitamins.",
+        "PreventionStrategies": "Use medicated feed with coccidiostats. Avoid overcrowding.",
+        "RecoveryMonitoring": "Check droppings daily for normalization. Monitor for 7-14 days."
+      },
+      "Disclaimer": "Consult a veterinarian for accurate diagnosis and treatment.",
+      "AlternativePredictions": [
+        {"label": "SALMONELLA", "confidence": 7},
+        {"label": "HEALTHY", "confidence": 5},
+        {"label": "NEWCASTLE DISEASE", "confidence": 4}
+      ]
+    },
+    "61-80": {
+      "HealthStatus": "Probable Coccidiosis Infection",
+      "RiskLevel": "Moderate to High",
+      "Symptoms": "Bloody diarrhea, lethargy, ruffled feathers, significant weight loss.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Administer anticoccidial drugs (e.g., Amprolium or Toltrazuril) promptly.",
+          "Isolate affected birds and ensure clean water."
+        ],
+        "ShortTermManagement": "Disinfect coop to reduce parasite load. Monitor for secondary infections.",
+        "PreventionStrategies": "Use coccidiostats regularly. Clean coop thoroughly.",
+        "RecoveryMonitoring": "Observe droppings and activity for 7-14 days. Consult vet if no improvement."
+      },
+      "Disclaimer": "High confidence but veterinary confirmation advised.",
+      "AlternativePredictions": [
+        {"label": "SALMONELLA", "confidence": 8},
+        {"label": "HEALTHY", "confidence": 4},
+        {"label": "NEWCASTLE DISEASE", "confidence": 3}
+      ]
+    },
+    "81-100": {
+      "HealthStatus": "Confirmed Coccidiosis Infection",
+      "RiskLevel": "High",
+      "Symptoms": "Severe bloody diarrhea, weight loss, reduced egg production, lethargy, ruffled feathers.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Administer anticoccidial drugs like Amprolium or Toltrazuril (follow dosage).",
+          "Isolate affected birds immediately.",
+          "Provide clean water to prevent dehydration."
+        ],
+        "ShortTermManagement": "Clean coop thoroughly to reduce oocysts. Offer vitamins to boost immunity.",
+        "PreventionStrategies": "Use medicated feed with coccidiostats. Maintain strict hygiene.",
+        "RecoveryMonitoring": "Monitor droppings daily for normalization. Check weight gain over 7-14 days."
+      },
+      "Disclaimer": "Urgent veterinary consultation recommended for severe cases.",
+      "AlternativePredictions": [
+        {"label": "SALMONELLA", "confidence": 9},
+        {"label": "HEALTHY", "confidence": 3},
+        {"label": "NEWCASTLE DISEASE", "confidence": 2}
+      ]
+    }
+  },
+  "SALMONELLA": {
+    "1-20": {
+      "HealthStatus": "Possible Salmonella Infection",
+      "RiskLevel": "Low",
+      "Symptoms": "May show mild diarrhea or reduced appetite. Confirm with observation.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Monitor for foul-smelling diarrhea or lethargy.",
+          "Ensure clean water and feed."
+        ],
+        "ShortTermManagement": "Check coop hygiene. Observe flock behavior closely.",
+        "PreventionStrategies": "Maintain biosecurity to prevent contamination.",
+        "RecoveryMonitoring": "Watch for symptoms over 5-7 days. Consult vet if needed."
+      },
+      "Disclaimer": "Low confidence detection. Consult a veterinarian.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 6},
+        {"label": "HEALTHY", "confidence": 9},
+        {"label": "NEWCASTLE DISEASE", "confidence": 3}
+      ]
+    },
+    "21-40": {
+      "HealthStatus": "Suspected Salmonella Infection",
+      "RiskLevel": "Moderate",
+      "Symptoms": "Possible foul-smelling diarrhea, lethargy, or reduced appetite.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Isolate potentially affected birds.",
+          "Provide electrolyte solutions in water."
+        ],
+        "ShortTermManagement": "Disinfect coop and replace bedding. Monitor unaffected birds.",
+        "PreventionStrategies": "Implement biosecurity measures. Check feed quality.",
+        "RecoveryMonitoring": "Observe for improved appetite over 5-10 days."
+      },
+      "Disclaimer": "Moderate confidence. Veterinary advice recommended.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 7},
+        {"label": "HEALTHY", "confidence": 7},
+        {"label": "NEWCASTLE DISEASE", "confidence": 4}
+      ]
+    },
+    "41-60": {
+      "HealthStatus": "Likely Salmonella Infection",
+      "RiskLevel": "Moderate to High",
+      "Symptoms": "Foul-smelling diarrhea, lethargy, swollen joints, reduced egg production.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Isolate affected birds to prevent spread.",
+          "Consult a veterinarian for antibiotics."
+        ],
+        "ShortTermManagement": "Disinfect coop with poultry-safe disinfectant. Provide supportive care.",
+        "PreventionStrategies": "Restrict coop access. Use clean feed and water.",
+        "RecoveryMonitoring": "Monitor energy levels and droppings for 5-10 days."
+      },
+      "Disclaimer": "Consult a veterinarian for accurate diagnosis.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 8},
+        {"label": "HEALTHY", "confidence": 6},
+        {"label": "NEWCASTLE DISEASE", "confidence": 5}
+      ]
+    },
+    "61-80": {
+      "HealthStatus": "Probable Salmonella Infection",
+      "RiskLevel": "High",
+      "Symptoms": "Foul-smelling diarrhea, significant lethargy, swollen joints, fever.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Isolate affected birds immediately.",
+          "Contact veterinarian for antibiotics (e.g., Oxytetracycline)."
+        ],
+        "ShortTermManagement": "Disinfect coop thoroughly. Monitor for human health risks.",
+        "PreventionStrategies": "Implement strict biosecurity. Consider vaccination.",
+        "RecoveryMonitoring": "Check for normal droppings and energy within 5-10 days."
+      },
+      "Disclaimer": "Salmonella poses human health risks. Consult a veterinarian.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 9},
+        {"label": "HEALTHY", "confidence": 5},
+        {"label": "NEWCASTLE DISEASE", "confidence": 4}
+      ]
+    },
+    "81-100": {
+      "HealthStatus": "Confirmed Salmonella Infection",
+      "RiskLevel": "High",
+      "Symptoms": "Severe foul-smelling diarrhea, lethargy, swollen joints, reduced egg production, fever.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Isolate affected birds immediately.",
+          "Consult veterinarian for antibiotics (e.g., Enrofloxacin).",
+          "Provide electrolyte solutions."
+        ],
+        "ShortTermManagement": "Disinfect coop with Virkon. Replace bedding.",
+        "PreventionStrategies": "Strict biosecurity and vaccination if available.",
+        "RecoveryMonitoring": "Monitor for recovery within 5-10 days. Watch for relapses."
+      },
+      "Disclaimer": "Urgent veterinary consultation needed due to human health risks.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 10},
+        {"label": "HEALTHY", "confidence": 4},
+        {"label": "NEWCASTLE DISEASE", "confidence": 3}
+      ]
+    }
+  },
+  "NEWCASTLE DISEASE": {
+    "1-20": {
+      "HealthStatus": "Possible Newcastle Disease",
+      "RiskLevel": "Low",
+      "Symptoms": "May show mild respiratory issues or reduced activity.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Monitor for coughing or gasping.",
+          "Ensure clean water and feed."
+        ],
+        "ShortTermManagement": "Observe flock for neurological or respiratory signs.",
+        "PreventionStrategies": "Maintain biosecurity to prevent spread.",
+        "RecoveryMonitoring": "Watch for symptoms over 5-7 days."
+      },
+      "Disclaimer": "Low confidence. Consult a veterinarian.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 4},
+        {"label": "SALMONELLA", "confidence": 8},
+        {"label": "HEALTHY", "confidence": 10}
+      ]
+    },
+    "21-40": {
+      "HealthStatus": "Suspected Newcastle Disease",
+      "RiskLevel": "Moderate",
+      "Symptoms": "Possible respiratory distress or green diarrhea.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Quarantine potentially affected birds.",
+          "Provide supportive care with clean water."
+        ],
+        "ShortTermManagement": "Monitor for neurological symptoms. Maintain warm coop.",
+        "PreventionStrategies": "Restrict coop access. Vaccinate healthy birds.",
+        "RecoveryMonitoring": "Observe for symptom progression over 7-10 days."
+      },
+      "Disclaimer": "Moderate confidence. Veterinary confirmation needed.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 5},
+        {"label": "SALMONELLA", "confidence": 7},
+        {"label": "HEALTHY", "confidence": 9}
+      ]
+    },
+    "41-60": {
+      "HealthStatus": "Likely Newcastle Disease",
+      "RiskLevel": "High",
+      "Symptoms": "Respiratory distress, green diarrhea, possible neurological signs.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Quarantine affected birds.",
+          "Notify veterinary authorities."
+        ],
+        "ShortTermManagement": "Provide supportive care. Avoid new bird introductions.",
+        "PreventionStrategies": "Vaccinate healthy birds. Implement biosecurity.",
+        "RecoveryMonitoring": "Monitor respiratory and neurological signs for 7-14 days."
+      },
+      "Disclaimer": "Consult veterinarian and authorities due to reportable disease.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 6},
+        {"label": "SALMONELLA", "confidence": 6},
+        {"label": "HEALTHY", "confidence": 8}
+      ]
+    },
+    "61-80": {
+      "HealthStatus": "Probable Newcastle Disease",
+      "RiskLevel": "Critical",
+      "Symptoms": "Severe respiratory distress, twisted neck, green diarrhea.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Quarantine affected birds immediately.",
+          "Notify veterinary authorities urgently."
+        ],
+        "ShortTermManagement": "Provide supportive care. Monitor all birds daily.",
+        "PreventionStrategies": "Vaccinate healthy birds. Restrict wild bird contact.",
+        "RecoveryMonitoring": "Observe for recovery over 7-21 days."
+      },
+      "Disclaimer": "Critical condition. Immediate veterinary action required.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 7},
+        {"label": "SALMONELLA", "confidence": 5},
+        {"label": "HEALTHY", "confidence": 7}
+      ]
+    },
+    "81-100": {
+      "HealthStatus": "Confirmed Newcastle Disease",
+      "RiskLevel": "Critical",
+      "Symptoms": "Severe respiratory distress, neurological issues (twisted neck, paralysis), green diarrhea, high mortality.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Quarantine affected birds immediately.",
+          "Notify authorities and veterinarian.",
+          "Provide supportive care with digestible feed."
+        ],
+        "ShortTermManagement": "Maintain warm, stress-free coop. Monitor mortality.",
+        "PreventionStrategies": "Vaccinate healthy birds. Enforce strict biosecurity.",
+        "RecoveryMonitoring": "Monitor respiratory and neurological recovery over 7-21 days."
+      },
+      "Disclaimer": "Urgent action required. Consult veterinarian and authorities.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 8},
+        {"label": "SALMONELLA", "confidence": 4},
+        {"label": "HEALTHY", "confidence": 6}
+      ]
+    }
+  },
+  "HEALTHY": {
+    "1-20": {
+      "HealthStatus": "Possibly Healthy",
+      "RiskLevel": "Low",
+      "Symptoms": "Normal behavior but confirm with observation.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Continue current care practices."
+        ],
+        "ShortTermManagement": "Monitor droppings and behavior weekly.",
+        "PreventionStrategies": "Maintain biosecurity and clean coop.",
+        "RecoveryMonitoring": "Check for any new symptoms over 5-7 days."
+      },
+      "Disclaimer": "Low confidence. Regular veterinary checkups recommended.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 3},
+        {"label": "SALMONELLA", "confidence": 7},
+        {"label": "NEWCASTLE DISEASE", "confidence": 9}
+      ]
+    },
+    "21-40": {
+      "HealthStatus": "Likely Healthy",
+      "RiskLevel": "Low",
+      "Symptoms": "Normal droppings, some active behavior.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Maintain current feeding and care."
+        ],
+        "ShortTermManagement": "Ensure balanced diet and clean water.",
+        "PreventionStrategies": "Conduct regular health checks. Maintain biosecurity.",
+        "RecoveryMonitoring": "Monitor egg production and behavior weekly."
+      },
+      "Disclaimer": "Continue monitoring and consult veterinarian if needed.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 4},
+        {"label": "SALMONELLA", "confidence": 6},
+        {"label": "NEWCASTLE DISEASE", "confidence": 8}
+      ]
+    },
+    "41-60": {
+      "HealthStatus": "Healthy",
+      "RiskLevel": "Low",
+      "Symptoms": "Normal droppings, active behavior, consistent egg production.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Continue current care practices."
+        ],
+        "ShortTermManagement": "Provide balanced diet with adequate protein.",
+        "PreventionStrategies": "Regular health checks and biosecurity measures.",
+        "RecoveryMonitoring": "Monitor weight and egg production weekly."
+      },
+      "Disclaimer": "Regular veterinary checkups recommended.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 5},
+        {"label": "SALMONELLA", "confidence": 5},
+        {"label": "NEWCASTLE DISEASE", "confidence": 7}
+      ]
+    },
+    "61-80": {
+      "HealthStatus": "Healthy",
+      "RiskLevel": "Low",
+      "Symptoms": "Normal droppings, active behavior, shiny feathers.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Maintain current care and feeding."
+        ],
+        "ShortTermManagement": "Ensure clean, ventilated coop and balanced diet.",
+        "PreventionStrategies": "Vaccinate for common diseases. Maintain biosecurity.",
+        "RecoveryMonitoring": "Monitor flock health weekly."
+      },
+      "Disclaimer": "Continue regular veterinary consultations.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 6},
+        {"label": "SALMONELLA", "confidence": 4},
+        {"label": "NEWCASTLE DISEASE", "confidence": 6}
+      ]
+    },
+    "81-100": {
+      "HealthStatus": "Confirmed Healthy",
+      "RiskLevel": "Low",
+      "Symptoms": "Normal droppings (firm, brown with white urates), active behavior, consistent egg production, shiny feathers.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Continue current care practices."
+        ],
+        "ShortTermManagement": "Provide balanced diet with 16-20% protein, vitamins, and minerals.",
+        "PreventionStrategies": "Conduct weekly health checks. Consider routine vaccinations.",
+        "RecoveryMonitoring": "Monitor weight, egg production, and behavior weekly."
+      },
+      "Disclaimer": "Regular veterinary consultations ensure ongoing flock health.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 7},
+        {"label": "SALMONELLA", "confidence": 3},
+        {"label": "NEWCASTLE DISEASE", "confidence": 5}
+      ]
+    }
+  },
+  "UNKNOWN": {
+    "1-20": {
+      "HealthStatus": "Unknown Condition",
+      "RiskLevel": "Uncertain",
+      "Symptoms": "Unable to identify symptoms.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Observe for any symptoms (e.g., diarrhea, lethargy).",
+          "Consult a veterinarian."
+        ],
+        "ShortTermManagement": "Ensure clean environment and monitor behavior.",
+        "PreventionStrategies": "Maintain general biosecurity.",
+        "RecoveryMonitoring": "Observe daily for developing symptoms."
+      },
+      "Disclaimer": "Unable to diagnose. Consult a veterinarian.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 2},
+        {"label": "SALMONELLA", "confidence": 6},
+        {"label": "HEALTHY", "confidence": 8}
+      ]
+    },
+    "21-40": {
+      "HealthStatus": "Unknown Condition",
+      "RiskLevel": "Uncertain",
+      "Symptoms": "No clear symptoms identified.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Monitor for diarrhea, respiratory issues, or lethargy.",
+          "Seek veterinary advice."
+        ],
+        "ShortTermManagement": "Provide clean water and supportive care.",
+        "PreventionStrategies": "Check feed and water for contamination.",
+        "RecoveryMonitoring": "Observe for symptoms over 5-7 days."
+      },
+      "Disclaimer": "Consult a veterinarian for accurate diagnosis.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 3},
+        {"label": "SALMONELLA", "confidence": 5},
+        {"label": "HEALTHY", "confidence": 7}
+      ]
+    },
+    "41-60": {
+      "HealthStatus": "Unknown Condition",
+      "RiskLevel": "Uncertain",
+      "Symptoms": "Unclear symptoms; further observation needed.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Monitor for specific symptoms like diarrhea or respiratory distress.",
+          "Consult a veterinarian promptly."
+        ],
+        "ShortTermManagement": "Maintain clean coop and supportive care.",
+        "PreventionStrategies": "Enforce biosecurity measures.",
+        "RecoveryMonitoring": "Check flock daily for new symptoms."
+      },
+      "Disclaimer": "Veterinary consultation required for diagnosis.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 4},
+        {"label": "SALMONELLA", "confidence": 4},
+        {"label": "HEALTHY", "confidence": 6}
+      ]
+    },
+    "61-80": {
+      "HealthStatus": "Unknown Condition",
+      "RiskLevel": "Uncertain",
+      "Symptoms": "No specific symptoms identified.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Observe closely for respiratory or digestive issues.",
+          "Contact a veterinarian for assessment."
+        ],
+        "ShortTermManagement": "Ensure clean environment and nutritious feed.",
+        "PreventionStrategies": "Maintain strict hygiene and biosecurity.",
+        "RecoveryMonitoring": "Monitor daily for symptom development."
+      },
+      "Disclaimer": "Professional diagnosis needed.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 5},
+        {"label": "SALMONELLA", "confidence": 3},
+        {"label": "HEALTHY", "confidence": 5}
+      ]
+    },
+    "81-100": {
+      "HealthStatus": "Unknown Condition",
+      "RiskLevel": "Uncertain",
+      "Symptoms": "Unable to identify specific symptoms.",
+      "TreatmentPlan": {
+        "ImmediateAction": [
+          "Observe for symptoms like diarrhea, lethargy, or respiratory issues.",
+          "Consult a veterinarian urgently."
+        ],
+        "ShortTermManagement": "Provide clean water, feed, and stress-free environment.",
+        "PreventionStrategies": "Maintain biosecurity and hygiene practices.",
+        "RecoveryMonitoring": "Monitor flock closely for any changes."
+      },
+      "Disclaimer": "Immediate veterinary consultation required.",
+      "AlternativePredictions": [
+        {"label": "COCCIDIOSIS", "confidence": 6},
+        {"label": "SALMONELLA", "confidence": 2},
+        {"label": "HEALTHY", "confidence": 4}
+      ]
+    }
+  }
+}
